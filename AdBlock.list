@@ -1,4 +1,4 @@
-# Shadowrocket AdBlock V6 - GPL-3.0 - modified 2026-12-22
+# Shadowrocket AdBlock V7 - GPL-3.0 - modified 2026-12-24
 # Source https://github.com/TG-Twilight/AWAvenue-Ads-Rule v1.7.9-release
 # Additional references https://github.com/217heidai/adblockfilters
 URL-REGEX,^http://router11\.gamersky\.com(:80)?/@/adSystem/
@@ -6,6 +6,8 @@ DOMAIN,cfgc.zztfly.com
 DOMAIN,upc.zztfly.com
 DOMAIN,api.shanghailingye.cn
 DOMAIN,bid.shanghailingye.cn
+DOMAIN,sl.shanghailingye.cn
+DOMAIN,sdkconf.shanghailingye.cn
 DOMAIN,api.anythinktech.com
 DOMAIN,cn-api-sec.anythinktech.com
 DOMAIN,cn-api.anythinktech.com
