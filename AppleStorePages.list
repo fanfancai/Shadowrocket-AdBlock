@@ -1,0 +1,7 @@
+# App Store catalog and selected account metadata. Keep installers and Apple ID authentication separate.
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN,bag.itunes.apple.com
+DOMAIN,init.itunes.apple.com
+DOMAIN,client-api.itunes.apple.com
+DOMAIN,entitlements.itunes.apple.com
+DOMAIN,entitlements-edge.itunes.apple.com
