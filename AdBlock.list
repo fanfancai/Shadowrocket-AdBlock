@@ -1,4 +1,4 @@
-# Shadowrocket AdBlock V10 - GPL-3.0 - modified 2026-12-24
+# Shadowrocket AdBlock V11 - GPL-3.0 - modified 2026-12-29
 # Source https://github.com/TG-Twilight/AWAvenue-Ads-Rule v1.7.9-release
 # Additional references https://github.com/217heidai/adblockfilters
 URL-REGEX,^http://router11\.gamersky\.com(:80)?/@/adSystem/
@@ -26,6 +26,10 @@ DOMAIN,sf6-fe-tos.pglstatp-toutiao.com
 DOMAIN,t2.fancyapi.com
 DOMAIN,lftxali.fancyapi.com
 DOMAIN,static.fancyapi.com
+DOMAIN,ad-h5-cdn.soulapp.cn
+DOMAIN,ad-h5-station-cdn.soulapp.cn
+DOMAIN,soul-ad.soulapp.cn
+DOMAIN,ssp.soulapp.cn
 DOMAIN-SUFFIX,ad-api.4pyun.com
 DOMAIN-SUFFIX,ad-cdn.qingting.fm
 DOMAIN-SUFFIX,ad-cmp.hismarttv.com
