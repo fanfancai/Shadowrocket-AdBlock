@@ -19,6 +19,10 @@ DOMAIN,ad-h5-station-cdn.soulapp.cn
 DOMAIN,ad-r.soulapp.cn
 DOMAIN,soul-ad.soulapp.cn
 DOMAIN,ssp.soulapp.cn
+DOMAIN,splash.soulapp.cn
+DOMAIN,ad-static.soulapp.cn
+DOMAIN,ad.soulapp.cn
+DOMAIN,ads.soulapp.cn
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,googlesyndication.com
 DOMAIN,adservice.google.com
